@@ -37,7 +37,7 @@ Ook heb je in javascript een local scope. Dit is wanneer je bijvoorbeeld een var
 # Context
 Context is de plek waarin je iets zet bij je javascript. Je kan de context achterhalen door 'this' te gebruiken. Als je 'this' aanroept in de console van je browser krijg je 'window' terug, omdat window een globale property is van je browser. Context is vooral belangrijk wanneer je gaat werken met functies in functies, of wanneer je een functie in een object stopt. Wanneer je een functie in een andere functie uitvoert is er een kans dat je undefined terug krijgt wanneer je 'this' aanroept, wat niet de bedoeling is.
 # Closure
-Als je een functie binnen in een functie aanmaakt, zou je verwachten dat variabele die daar gedeclared worden verdwijnen. In onderstaand voorbeeld is de functie isItGone() alleen beschikbaar binnen in de functie myFunc().
+Als je een functie binnen in een functie aanmaakt, verwacht je dat de variabelen die daar gedeclareerd worden verdwijnen. In onderstaand voorbeeld is de functie isItGone() alleen beschikbaar binnen in de functie myFunc().
 ```javascript
 const myFunc = () => {
   let gone = false;
@@ -49,7 +49,7 @@ const myFunc = () => {
 const createFunc = myFunc();
 createFunc();
 ```
-Je zou dus denken dat createFunc() geen false print in de console. Maar dankzij closure in JS doet de code dat dus wel. De functie myFunc() bestond al op het moment dat createFunc() gedeclareerd werd. Hierdoor wordt het een referentie naar de instance isItGone() . En de instance isItGone() wordt op zijn beurt weer een referentie naar zijn lexical environment -> de omgeving waar hij in gedeclareerd wordt, in dit geval de functie myFunc() . Dit zorgt ervoor dat de variabele gone blijft bestaan. (Uitleg met behulp van Marvin Sernee)
+Je zou dus denken dat createFunc() geen false print in de console. Maar dankzij closure in JS doet de code dat dus wel. De functie myFunc() bestond al op het moment dat createFunc() gedeclareerd werd. Hierdoor wordt het een referentie naar de instance isItGone() . En de instance isItGone() wordt op zijn beurt weer een referentie naar zijn lexical environment, de omgeving waar hij in gedeclareerd wordt, in dit geval de functie myFunc() . Dit zorgt ervoor dat de variabele gone blijft bestaan. (Uitleg met behulp van Marvin Sernee)
 # Hoisting
 ```javascript
 <p id="paragraph"></p>    
