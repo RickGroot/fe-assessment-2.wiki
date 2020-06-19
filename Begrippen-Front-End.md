@@ -76,7 +76,9 @@ var myFunc = oceanFunc();
 myFunc();
 ```
 
-Doordat de functie uit zijn scope alle informatie kan halen kan de code gewoon worden uitgevoerd.
+Doordat de functie uit zijn scope alle informatie kan halen kan de code gewoon worden uitgevoerd.    
+    
+Kortom, wanneer je een functie declareert binnen een andere functie, heeft de binnenste functie toegang tot alle variabelen en scopes van de buitenste functie. Zelfs als de buitenste functie al klaar is met uitvoeren en de variabelen niet meer beschikbaar zijn buiten die functie. (Web Dev Simplifier, 2019, 06:22–06:55)
 
 # Hoisting
 ```javascript
@@ -93,4 +95,5 @@ Hoisting is wanneer je een variabele eerst een waarde geeft voordat deze word ge
 # Bronnen
 Pandey, S. (2020, 8 januari). JavaScript | Hoisting. GeeksforGeeks. https://www.geeksforgeeks.org/javascript-hoisting/    
 Programming with Mosh. (2018, 15 mei). JavaScript this Keyword [Video]. YouTube. https://www.youtube.com/watch?v=gvicrj31JOM    
+Web Dev Simplifier. (2019, 3 december). Learn Closures In 7 Minutes [Video]. YouTube. https://www.youtube.com/watch?v=3a0I8ICR1Vg    
 
