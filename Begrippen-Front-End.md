@@ -17,6 +17,7 @@ Wanneer de wifi slecht is is het handig om een slechtere versie van de pagina te
 Alle teksten van de pagina staan in de html. Wanneer alleen de html kan worden ingeladen is dus wel alle content op de pagina beschikbaar, er wordt dus geen content toegevoegd door JS of CSS. Als de CSS wordt ingeladen krijgt alles een mooie style erbij. De classes op de html zijn zo ingesteld dat alle content te zien  is wanneer de JS niet laadt. Hierdoor gaat er dus geen belangrijke content verloren. Wanneer de JS wel wordt geladen werkt het uit klap menu en worden de classes zo aangepast dat de informatie uit klapt. Check een live versie van de pagina hier: https://rickert41-datingsite.glitch.me/list 
 # DOM & Recursion
 De dom is de structuur van een html document. Door middel van javaScript kun je door de DOM heen navigeren en er dingen uit pakken. Soms wil je meerdere dingen uit de DOM halen. Om deze eruit te halen moet je een recursive function maken. Dit is een functie die zichzelf herhaalt tot hij alles door is. Zo kun je dus bijvoorbeeld alle p elementen of articles uit de DOM halen. Een recursion function kan met een loop, maar gaat vaak moet een function die lijkt op een loop omdat je daar meer complexe systemen mee kan doen.
+
 # Scope
 Binnen een javascript bestand heb je verschillende functies en variabelen. Ook heb je verschillende scopes binnen een javascript bestand, deze hebben invloed op je variabelen en je moet ermee rekening houden wanneer je een variabele aanmaakt. 
 ```javascript
@@ -33,23 +34,39 @@ var b = 3+a;
 }    
 ```
 
-Ook heb je in javascript een local scope. Dit is wanneer je bijvoorbeeld een variabele declareert binnen een functie. In het bovenstaande voorbeeld staan variabelen a en b binnen de functie, en staan dus in een local scope. A en b kun je daarom later niet oproepen in het document, ze zijn dus niet zichtbaar buiten de functie.
+Ook heb je in javascript een local scope. Dit is wanneer je bijvoorbeeld een variabele declareert binnen een functie. In het bovenstaande voorbeeld staan variabelen a en b binnen de functie, en staan dus in een local scope. A en b kun je daarom later niet oproepen in het document, ze zijn dus niet zichtbaar buiten de functie.    
+
+```javascript
+var age = 4;    
+function messageAge() {    
+var name = d0cument.querySelector(".name");    
+console.log("de leeftijd van " + name + " is " + age + " jaar");    
+}    
+messageAge()  //'de leeftijd van |name| is 4 jaar'    
+```
+Door global scope en local scope te mixen heb je onderscheid tussen de belangrijke variabelen die het hele document nodig heeft, en kleine variabelen die je nodig hebt in alleen een functie. In het voorbeeld hierboven is age dus een belangrijk element en de name is alleen nodig in de functie. Hierdoor wordt de code lichter om te runnen aangezien de variabele name alleen bestaat binnen de functie.
+
 # Context
 Context is de plek waarin je iets zet bij je javascript. Je kan de context achterhalen door 'this' te gebruiken. Als je 'this' aanroept in de console van je browser krijg je 'window' terug, omdat window een globale property is van je browser. Context is vooral belangrijk wanneer je gaat werken met functies in functies, of wanneer je een functie in een object stopt. Wanneer je een functie in een andere functie uitvoert is er een kans dat je undefined terug krijgt wanneer je 'this' aanroept, wat niet de bedoeling is.
+
 # Closure
-Als je een functie binnen in een functie aanmaakt, verwacht je dat de variabelen die daar gedeclareerd worden verdwijnen. In onderstaand voorbeeld is de functie isItGone() alleen beschikbaar binnen in de functie myFunc().
+Elke scope heeft toegang tot alles buiten zijn eigen scope. Zo is dus de functie zelf een scope maar ook het hele JavaScript bestand is een scope. Dus de functie heeft toegang tot de variabelen die hoger staan dan zijn eigen scope. Dit principe kan ook toegepast worden bij een functie binnen een functie.
+
 ```javascript
-const myFunc = () => {
-  let gone = false;
-  const isItGone = () => {
-    console.log(gone);
+function oceanFunc() {
+  var place = 'Oceaan';
+  function logOcean() {
+    alert(place);
   }
-  return isItGone;
+  return logOcean;
 }
-const createFunc = myFunc();
-createFunc();
+
+var myFunc = oceanFunc();
+myFunc();
 ```
-Je zou dus denken dat createFunc() geen false print in de console. Maar dankzij closure in JS doet de code dat dus wel. De functie myFunc() bestond al op het moment dat createFunc() gedeclareerd werd. Hierdoor wordt het een referentie naar de instance isItGone() . En de instance isItGone() wordt op zijn beurt weer een referentie naar zijn lexical environment, de omgeving waar hij in gedeclareerd wordt, in dit geval de functie myFunc() . Dit zorgt ervoor dat de variabele gone blijft bestaan. (Uitleg met behulp van Marvin Sernee)
+
+Doordat de functie uit zijn scope alle informatie kan halen kan de code gewoon worden uitgevoerd.
+
 # Hoisting
 ```javascript
 <p id="paragraph"></p>    
@@ -59,5 +76,9 @@ element.innerHTML = x;
 var x; 
 ```   
 
-Hoisting is wanneer je een variabele eerst een waarde geeft voordat deze word gedeclareerd, zoals in bovenstaand voorbeeld. Eerst krijgt x de waarde 5 en later wordt x pas gedeclareerd. In de HTML staat een lege paragraph, met een id die in het javascript bestand word aangeroepen. Bij bovenstaand voorbeeld staat er nu dus in de paragraph een 5. Dit word via javascript hoisting gedaan, omdat de x later pas wordt gedeclareerd. Belangrijk is dat je alleen kan hoisten met het var keyword, en dus niet met let en const.
+Hoisting is wanneer je een variabele eerst een waarde geeft voordat deze word gedeclareerd, zoals in bovenstaand voorbeeld. Eerst krijgt x de waarde 5 en later wordt x pas gedeclareerd. In de HTML staat een lege paragraph, met een id die in het javascript bestand word aangeroepen. Bij bovenstaand voorbeeld staat er nu dus in de paragraph een 5. Dit word via javascript hoisting gedaan, omdat de x later pas wordt gedeclareerd. Belangrijk is dat je alleen kan hoisten met het var keyword, en dus niet met let en const.    
+> "Basically, it gives us an advantage that no matter where functions and variables are declared, they are moved to the top of their scope regardless of whether their scope is global or local." (Pandey, 2020)
+
+# Bronnen
+Pandey, S. (2020, 8 januari). JavaScript | Hoisting. GeeksforGeeks. https://www.geeksforgeeks.org/javascript-hoisting/    
 
