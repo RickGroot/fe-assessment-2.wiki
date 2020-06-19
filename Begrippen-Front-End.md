@@ -47,7 +47,18 @@ messageAge()  //'de leeftijd van |name| is 4 jaar'
 Door global scope en local scope te mixen heb je onderscheid tussen de belangrijke variabelen die het hele document nodig heeft, en kleine variabelen die je nodig hebt in alleen een functie. In het voorbeeld hierboven is age dus een belangrijk element en de name is alleen nodig in de functie. Hierdoor wordt de code lichter om te runnen aangezien de variabele name alleen bestaat binnen de functie.
 
 # Context
-Context is de plek waarin je iets zet bij je javascript. Je kan de context achterhalen door 'this' te gebruiken. Als je 'this' aanroept in de console van je browser krijg je 'window' terug, omdat window een globale property is van je browser. Context is vooral belangrijk wanneer je gaat werken met functies in functies, of wanneer je een functie in een object stopt. Wanneer je een functie in een andere functie uitvoert is er een kans dat je undefined terug krijgt wanneer je 'this' aanroept, wat niet de bedoeling is.
+```javascript
+const movie = {    
+   script: 'a',    
+   lines: ["a", "b", "c"],    
+   show() {    
+      console.log(this);    
+  }    
+};    
+    
+movie.show //Dit logt het object van waar show() in zit in de console    
+```
+Context is de plek waarin je iets zet bij je javascript. Je kan de context achterhalen door 'this' te gebruiken. Als je 'this' aanroept in de console van je browser krijg je 'window' terug, omdat window een globale property is van je browser. Context is vooral belangrijk wanneer je gaat werken met functies in functies, of wanneer je een functie in een object stopt. Wanneer je this gebruikt in een method geeft het het object terug waarin de functie wordt aangeroepen, wat er dus ook hierboven gebeurd. (Programming with Mosh, 2018, 00:00–01:35)
 
 # Closure
 Elke scope heeft toegang tot alles buiten zijn eigen scope. Zo is dus de functie zelf een scope maar ook het hele JavaScript bestand is een scope. Dus de functie heeft toegang tot de variabelen die hoger staan dan zijn eigen scope. Dit principe kan ook toegepast worden bij een functie binnen een functie.
@@ -81,4 +92,5 @@ Hoisting is wanneer je een variabele eerst een waarde geeft voordat deze word ge
 
 # Bronnen
 Pandey, S. (2020, 8 januari). JavaScript | Hoisting. GeeksforGeeks. https://www.geeksforgeeks.org/javascript-hoisting/    
+Programming with Mosh. (2018, 15 mei). JavaScript this Keyword [Video]. YouTube. https://www.youtube.com/watch?v=gvicrj31JOM    
 
