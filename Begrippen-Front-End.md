@@ -1,20 +1,21 @@
 # Progressive enhancement
 Wanneer de wifi slecht is is het handig om een slechtere versie van de pagina te laten zien. Hierdoor kan alle content altijd worden laten zien. Ook geld dit voor andere browsers, waar misschien grid niet word ondersteund. Je kan bijvoorbeeld CSS zichzelf laten overwriten, dus eerst iets flex-box geven en later overwriten met grid. Zo hebben browsers die geen grid ondersteunen flex. Let ook op de JS van je site. Soms laad deze niet in, en dan moet wel alle(of belangrijke) content nog te zien zijn.
 ## Job stories
-### Project job story
-> Wanneer ik op zoek ben naar leuke personen wil ik kunnen filteren op verschillende categorieën, zodat ik alleen de mensen vind die een eigenschap hebben die ik leuk vindt en de niet leuke interesses/eigenschappen weg worden gelaten.    
+### General job story
+> Wanneer ik een contactformulier aan het invullen ben wil ik weten wanneer ik iets verkeerd heb ingevuld, waardoor ik snel dat kan aanpassen.    
 
 ### JS job story
-> Wanneer ik op ziek ben naar leuke personen wil ik de belangrijkste informatie van personen eerst kunnen zien, zo weet ik snel of ik interesses heb en kan ik meer informatie bekijken.    
+> Wanneer ik een contactformulier aan het invullen ben wil ik op een niet storende manier zien wanneer ik iets verkeerd of goed heb ingevuld, zodat ik makkelijk iets kan aanpassen of rustig verder kan gaan.    
 
 ### CSS job story
-> Wanneer ik aan het zoeken ben wil ik een overzichtelijke lijst van personen hebben, waarin alle informatie staat verwerkt. Hierdoor kan ik snel alle informatie bekijken en leuke personen vinden.    
+> Wanneer ik een contactformulier verkeerd heb ingevuld wil ik dat weten, zodat ik de fout kan herstellen en het formulier goed kan invullen.    
 
 ### HTML job story
-> Wanneer ik aan het zoeken ben wil ik alle content van de pagina kunnen zien, zodat ik alsnog alle informatie kan lezen.    
+> Wanneer ik een contactformulier invul wil ik makkelijk kunnen zijn wat ik waar moet invullen, zodat ik zo min mogelijk fouten kan maken tijdens het invullen.    
 
 ## Toepassing
-Alle teksten van de pagina staan in de html. Wanneer alleen de html kan worden ingeladen is dus wel alle content op de pagina beschikbaar, er wordt dus geen content toegevoegd door JS of CSS. Als de CSS wordt ingeladen krijgt alles een mooie style erbij. De classes op de html zijn zo ingesteld dat alle content te zien  is wanneer de JS niet laadt. Hierdoor gaat er dus geen belangrijke content verloren. Wanneer de JS wel wordt geladen werkt het uit klap menu en worden de classes zo aangepast dat de informatie uit klapt. Check een live versie van de pagina hier: https://rickert41-datingsite.glitch.me/list 
+/////////////////////////////////////////////////////////////////////////////////////////////NOG TOEVOEGEN
+ 
 # DOM & Recursion
 De dom is de structuur van een html document. Door middel van javaScript kun je door de DOM heen navigeren en er dingen uit pakken. Soms wil je meerdere dingen uit de DOM halen. Om deze eruit te halen moet je een recursive function maken. Dit is een functie die zichzelf herhaalt tot hij alles door is. Zo kun je dus bijvoorbeeld alle p elementen of articles uit de DOM halen. Een recursion function kan met een loop, maar gaat vaak moet een function die lijkt op een loop omdat je daar meer complexe systemen mee kan doen.
 
