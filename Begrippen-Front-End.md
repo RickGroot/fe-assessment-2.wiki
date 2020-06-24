@@ -97,4 +97,4 @@ Hoisting is wanneer je een variabele eerst een waarde geeft voordat deze word ge
 Pandey, S. (2020, 8 januari). JavaScript | Hoisting. GeeksforGeeks. https://www.geeksforgeeks.org/javascript-hoisting/    
 Programming with Mosh. (2018, 15 mei). JavaScript this Keyword [Video]. YouTube. https://www.youtube.com/watch?v=gvicrj31JOM    
 Web Dev Simplifier. (2019, 3 december). Learn Closures In 7 Minutes [Video]. YouTube. https://www.youtube.com/watch?v=3a0I8ICR1Vg    
-
+Valutis, O. (2020, 12 mei). Styling & Customizing File Inputs the Smart Way. Codrops. https://tympanus.net/codrops/2015/09/15/styling-customizing-file-inputs-smart-way/    
