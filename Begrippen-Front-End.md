@@ -5,16 +5,16 @@ Wanneer de wifi slecht is is het handig om een slechtere versie van de pagina te
 > Wanneer ik een contactformulier aan het invullen ben wil ik weten wanneer ik iets verkeerd heb ingevuld, waardoor ik snel dat kan aanpassen.    
 
 ### JS job story
-> Wanneer ik een contactformulier aan het invullen ben wil ik op een niet storende manier zien wanneer ik iets verkeerd of goed heb ingevuld, zodat ik makkelijk iets kan aanpassen of rustig verder kan gaan.    
+> Wanneer ik een contactformulier aan het invullen ben wil ik op een niet storende manier zien wanneer ik iets verkeerd of goed heb ingevuld, ook wanneer ik toch op de verzendknop druk, zodat ik makkelijk iets kan aanpassen of rustig verder kan gaan.    
 
 ### CSS job story
-> Wanneer ik een contactformulier verkeerd heb ingevuld wil ik dat weten, zodat ik de fout kan herstellen en het formulier goed kan invullen.    
+> Wanneer ik een veld in het contactformulier verkeerd heb ingevuld wil ik dat weten, zodat ik de fout kan herstellen en het formulier goed kan invullen.    
 
 ### HTML job story
 > Wanneer ik een contactformulier invul wil ik makkelijk kunnen zijn wat ik waar moet invullen, zodat ik zo min mogelijk fouten kan maken tijdens het invullen.    
 
 ## Toepassing
-/////////////////////////////////////////////////////////////////////////////////////////////NOG TOEVOEGEN
+Het formulier is duidelijk gestructureerd in de HTML en wordt vervolgens gestyled voor CSS. Wanneer de javaScript niet in word geladen is de HTML & CSS genoeg om een mooi formulier te laten zien, maar dan optbreken er een paar interacties. Wanneer de JS wel beschikbaar is staat er bijvoorbeeld een character count en word het duidelijker wanneer je een afbeelding hebt geüpload, daarbij krijg je ook een pop-up wanneer je iets verkeerd hebt ingevuld maar toch op de verstuur knop drukt.
  
 # DOM & Recursion
 De dom is de structuur van een html document. Door middel van javaScript kun je door de DOM heen navigeren en er dingen uit pakken. Soms wil je meerdere dingen uit de DOM halen. Om deze eruit te halen moet je een recursive function maken. Dit is een functie die zichzelf herhaalt tot hij alles door is. Zo kun je dus bijvoorbeeld alle p elementen of articles uit de DOM halen. Een recursion function kan met een loop, maar gaat vaak moet een function die lijkt op een loop omdat je daar meer complexe systemen mee kan doen.
